@@ -1,0 +1,7 @@
+Installation :
+1.pip install flask
+2.pip install Flask-Mail
+3.pip install Flash-SQLAlchemy
+4.pip install mysqlclient
+5.pip install Flask-Login 
+6.python
